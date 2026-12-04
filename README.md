@@ -1,5 +1,7 @@
 # braille-label-generator-js
 
+[![ci](https://github.com/andrew-myers-collab/braille-label-generator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/braille-label-generator-js/actions/workflows/ci.yml)
+
 Braille labels for rooms, drawers, and household items are expensive to order one at a time, and home-printed labels often have dots of the wrong size or spacing. `braille-label-generator-js` turns plain text into uncontracted Unified English Braille (UEB, grade 1) and writes a printable binary STL plate. Dot sizes come from public specifications. It is a JavaScript (Node) port of the Python project `braille-label-generator`, with the same rules, rule IDs, rounding, exit codes, and output on the same synthetic data. It has no npm dependency.
 
 ## Quick start
