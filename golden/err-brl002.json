@@ -1,0 +1,11 @@
+{
+  "args": [
+    "translate",
+    "   "
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL002: text is empty or has only spaces\n",
+  "files": {},
+  "stl_files": {}
+}

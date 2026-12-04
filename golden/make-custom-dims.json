@@ -1,0 +1,21 @@
+{
+  "args": [
+    "make",
+    "Hi",
+    "-o",
+    "hi.stl",
+    "--dot-base",
+    "1.6",
+    "--max-cells",
+    "5"
+  ],
+  "exit": 0,
+  "stdout": "Hi  ⠠⠓⠊  3 cells, 1 line, plate 25.7 x 14.4 x 2.0 mm, 6 dots -> hi.stl\n",
+  "stderr": "",
+  "files": {
+    "hi.stl": "bde0ea2771130ee033f0ae691eba709b990fcad1692307be43e472ed8e3fb41e"
+  },
+  "stl_files": {
+    "hi.stl": "make-custom-dims.stl"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--dot-height",
+    "1.0",
+    "--dot-base",
+    "1.5"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL014: height is more than base / 2 (taller than a half sphere)\n",
+  "files": {},
+  "stl_files": {}
+}

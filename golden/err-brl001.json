@@ -1,0 +1,11 @@
+{
+  "args": [
+    "translate",
+    "a@b"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL001: unsupported character '@' at position 2\n",
+  "files": {},
+  "stl_files": {}
+}

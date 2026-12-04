@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--dot-pitch",
+    "2.0",
+    "--dot-base",
+    "1.8"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL011: dot_pitch is less than base + 0.4 (dots touch)\n",
+  "files": {},
+  "stl_files": {}
+}

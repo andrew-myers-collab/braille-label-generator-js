@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--preset",
+    "nls-800",
+    "--dot-base",
+    "1.5"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL005: a preset cannot be mixed with custom dot options\n",
+  "files": {},
+  "stl_files": {}
+}

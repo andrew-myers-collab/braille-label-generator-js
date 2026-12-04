@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--dot-pitch",
+    "2.9",
+    "--cell-pitch",
+    "5.0"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL012: cell_pitch - dot_pitch is less than base + 1.0 (cells run together)\n",
+  "files": {},
+  "stl_files": {}
+}

@@ -1,0 +1,22 @@
+{
+  "args": [
+    "batch",
+    "samples/labels.csv",
+    "-o",
+    "out"
+  ],
+  "exit": 0,
+  "stdout": "Pantry  ⠠⠏⠁⠝⠞⠗⠽  7 cells, 1 line, plate 53.1 x 14.4 x 2.0 mm, 23 dots -> out/pantry.stl\nRoom 101  ⠠⠗⠕⠕⠍⠀⠼⠁⠚⠁  10 cells, 1 line, plate 73.6 x 14.4 x 2.0 mm, 23 dots -> out/room-101.stl\nEXIT  ⠠⠠⠑⠭⠊⠞  6 cells, 1 line, plate 46.2 x 14.4 x 2.0 mm, 14 dots -> out/exit.stl\nKitchen  ⠠⠅⠊⠞⠉⠓⠑⠝  8 cells, 1 line, plate 59.9 x 14.4 x 2.0 mm, 20 dots -> out/kitchen.stl\nMug 2  ⠠⠍⠥⠛⠀⠼⠃  7 cells, 1 line, plate 53.1 x 14.4 x 2.0 mm, 17 dots -> out/mug-2.stl\nSpices  ⠠⠎⠏⠊⠉⠑⠎  7 cells, 1 line, plate 53.1 x 14.4 x 2.0 mm, 17 dots -> out/spices.stl\nRm 3a  ⠠⠗⠍⠀⠼⠉⠰⠁  8 cells, 1 line, plate 59.9 x 14.4 x 2.0 mm, 17 dots -> out/rm-3a.stl\nWell-known  ⠠⠺⠑⠇⠇⠤⠅⠝⠕⠺⠝  11 cells, 1 line, plate 80.5 x 14.4 x 2.0 mm, 32 dots -> out/well-known.stl\n8 labels written\n",
+  "stderr": "",
+  "files": {
+    "out/exit.stl": "dfbbdc01e67f773f02ae79113bac3f98b3ecc13671b6ba082bff6bae647e34e3",
+    "out/kitchen.stl": "93079699c3735749ae52dd6ecc96013e1b0b94894d9546b1aed2989eca1080f4",
+    "out/mug-2.stl": "5c71ae6748310e14c075612621545fe9bf21c6aca2f24149eef350ed3f2d7637",
+    "out/pantry.stl": "b2f22e091d5304952166966fa86f0766971eb6708aa7c174d014041107d20f34",
+    "out/rm-3a.stl": "13b101e4ca28c71e89365952f1e7b3cce8dce204d31890f8f5c94d479bd50e04",
+    "out/room-101.stl": "a4754a82b656e13b9d6472ba6d30a85d9ad85842946fb692c8a135d58239436c",
+    "out/spices.stl": "4c9c3b3dc7ea684f93b03d494a3d0de37bc7104d23df276b463c1b5016b00513",
+    "out/well-known.stl": "b7a7929f25ae991b8e4f83aa0dbe72af2f4d084a90e81c3340e24911c1b8ac34"
+  },
+  "stl_files": {}
+}

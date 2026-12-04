@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "Pantry",
+    "-o",
+    "pantry.stl"
+  ],
+  "exit": 0,
+  "stdout": "Pantry  ⠠⠏⠁⠝⠞⠗⠽  7 cells, 1 line, plate 53.1 x 14.4 x 2.0 mm, 23 dots -> pantry.stl\n",
+  "stderr": "",
+  "files": {
+    "pantry.stl": "b2f22e091d5304952166966fa86f0766971eb6708aa7c174d014041107d20f34"
+  },
+  "stl_files": {
+    "pantry.stl": "make-pantry.stl"
+  }
+}

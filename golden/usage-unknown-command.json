@@ -1,0 +1,10 @@
+{
+  "args": [
+    "bogus"
+  ],
+  "exit": 2,
+  "stdout": "",
+  "stderr": null,
+  "files": {},
+  "stl_files": {}
+}

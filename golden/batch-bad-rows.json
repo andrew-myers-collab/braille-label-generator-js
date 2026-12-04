@@ -1,0 +1,13 @@
+{
+  "args": [
+    "batch",
+    "samples/bad_labels.csv",
+    "-o",
+    "out"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "row 2 (ok-1): BRL015: duplicate id 'ok-1'\nrow 3 (at-sign): BRL001: unsupported character '@' at position 10\nrow 4 (long-word): BRL003: a word of 45 cells is longer than max_cells 20\nrow 5 (many-words): BRL004: text needs 13 lines; max_lines is 4\n4 of 5 rows have errors; nothing written\n",
+  "files": {},
+  "stl_files": {}
+}

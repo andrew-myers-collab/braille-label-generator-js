@@ -1,0 +1,10 @@
+{
+  "args": [
+    "ranges"
+  ],
+  "exit": 0,
+  "stdout": "Dimensions of ada-2010 against 2010 ADA Standards Table 703.3.1 (mm)\nbase          1.55   1.5..1.6   inside\nheight        0.75   0.6..0.9   inside\ndot_pitch     2.40   2.3..2.5   inside\ncell_pitch    6.85   6.1..7.6   inside\nline_pitch   10.10   10.0..10.2   inside\n",
+  "stderr": "",
+  "files": {},
+  "stl_files": {}
+}

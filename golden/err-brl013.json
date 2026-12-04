@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--dot-pitch",
+    "3.0",
+    "--line-pitch",
+    "8.0"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL013: line_pitch is less than 2 * dot_pitch + base + 1.0\n",
+  "files": {},
+  "stl_files": {}
+}

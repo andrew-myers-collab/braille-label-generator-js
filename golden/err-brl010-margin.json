@@ -1,0 +1,15 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--margin",
+    "20"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL010: margin 20.0 is outside 2.0..15.0\n",
+  "files": {},
+  "stl_files": {}
+}

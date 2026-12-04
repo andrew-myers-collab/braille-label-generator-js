@@ -1,0 +1,15 @@
+{
+  "args": [
+    "make",
+    "abcdefghij",
+    "-o",
+    "x.stl",
+    "--max-cells",
+    "5"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL003: a word of 10 cells is longer than max_cells 5\n",
+  "files": {},
+  "stl_files": {}
+}

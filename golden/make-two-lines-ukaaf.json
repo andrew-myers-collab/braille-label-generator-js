@@ -1,0 +1,19 @@
+{
+  "args": [
+    "make",
+    "Exit door left",
+    "-o",
+    "exit.stl",
+    "--preset",
+    "ukaaf-b008",
+    "--max-cells",
+    "8"
+  ],
+  "exit": 0,
+  "stdout": "Exit door left  ⠠⠑⠭⠊⠞⠀⠙⠕⠕⠗⠀⠇⠑⠋⠞  5 cells, 3 lines, plate 36.0 x 34.5 x 2.0 mm, 38 dots -> exit.stl\n",
+  "stderr": "",
+  "files": {
+    "exit.stl": "63d987298519bcb79edf99c97977b2f3e19b96ea0b78aae6378f6a4d64a3a044"
+  },
+  "stl_files": {}
+}

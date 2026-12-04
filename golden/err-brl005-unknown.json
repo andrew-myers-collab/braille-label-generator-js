@@ -1,0 +1,15 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--preset",
+    "nope"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL005: unknown preset 'nope'; use one of ada-2010, ukaaf-b008, nls-800\n",
+  "files": {},
+  "stl_files": {}
+}

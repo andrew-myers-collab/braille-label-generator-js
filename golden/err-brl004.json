@@ -1,0 +1,17 @@
+{
+  "args": [
+    "make",
+    "a b c",
+    "-o",
+    "x.stl",
+    "--max-cells",
+    "1",
+    "--max-lines",
+    "2"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL004: text needs 3 lines; max_lines is 2\n",
+  "files": {},
+  "stl_files": {}
+}

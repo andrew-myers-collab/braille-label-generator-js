@@ -1,0 +1,11 @@
+{
+  "args": [
+    "translate",
+    "3a, 1,000.5 NASA Ab 12.x, I'm: ok;"
+  ],
+  "exit": 0,
+  "stdout": "⠼⠉⠰⠁⠂⠀⠼⠁⠂⠚⠚⠚⠲⠑⠀⠠⠠⠝⠁⠎⠁⠀⠠⠁⠃⠀⠼⠁⠃⠲⠭⠂⠀⠠⠊⠄⠍⠒⠀⠕⠅⠆\n",
+  "stderr": "",
+  "files": {},
+  "stl_files": {}
+}

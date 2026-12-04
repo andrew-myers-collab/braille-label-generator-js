@@ -1,0 +1,15 @@
+{
+  "args": [
+    "make",
+    "a",
+    "-o",
+    "x.stl",
+    "--dot-base",
+    "3"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "BRL010: base 3.0 is outside 1.0..2.0\n",
+  "files": {},
+  "stl_files": {}
+}

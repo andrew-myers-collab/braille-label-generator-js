@@ -1,0 +1,12 @@
+{
+  "args": [
+    "ranges",
+    "--preset",
+    "nls-800"
+  ],
+  "exit": 0,
+  "stdout": "Dimensions of nls-800 against 2010 ADA Standards Table 703.3.1 (mm)\nbase          1.44   1.5..1.6   outside\nheight        0.48   0.6..0.9   outside\ndot_pitch     2.34   2.3..2.5   inside\ncell_pitch    6.22   6.1..7.6   inside\nline_pitch   10.16   10.0..10.2   inside\n",
+  "stderr": "",
+  "files": {},
+  "stl_files": {}
+}
